@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-27T19:32:39.120018+00:00",
-  "generated_at_beijing": "2026-11-28T03:32:39.120000+08:00",
+  "generated_at": "2026-11-30T23:31:46.472436+00:00",
+  "generated_at_beijing": "2026-12-01T07:31:46.472420+08:00",
   "source": "AKShare fund_etf_hist_em / Eastmoney",
   "frequency": "daily_after_close",
   "price_basis": "未复权",
-  "success_count": 10,
+  "success_count": 1,
   "total_count": 10,
   "items": [
     {
@@ -22,8 +22,8 @@
       "strategy_base_high": null,
       "strategy_base_source": "待人工确认",
       "price_basis": "未复权",
-      "status": "ok",
-      "error": null
+      "status": "stale",
+      "error": "Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。"
     },
     {
       "code": "512010",
@@ -39,8 +39,8 @@
       "strategy_base_high": null,
       "strategy_base_source": "待人工确认",
       "price_basis": "未复权",
-      "status": "ok",
-      "error": null
+      "status": "stale",
+      "error": "Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。"
     },
     {
       "code": "159928",
@@ -56,8 +56,8 @@
       "strategy_base_high": null,
       "strategy_base_source": "待人工确认",
       "price_basis": "未复权",
-      "status": "ok",
-      "error": null
+      "status": "stale",
+      "error": "Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。"
     },
     {
       "code": "588000",
@@ -73,8 +73,8 @@
       "strategy_base_high": null,
       "strategy_base_source": "待人工确认",
       "price_basis": "未复权",
-      "status": "ok",
-      "error": null
+      "status": "stale",
+      "error": "Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。"
     },
     {
       "code": "516160",
@@ -90,20 +90,20 @@
       "strategy_base_high": null,
       "strategy_base_source": "待人工确认",
       "price_basis": "未复权",
-      "status": "ok",
-      "error": null
+      "status": "stale",
+      "error": "Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。"
     },
     {
       "code": "159995",
       "name": "芯片ETF",
       "sector": "半导体",
-      "date": "2026-11-27",
-      "close": 0.836,
-      "prev_close": 0.76,
-      "change_pct": 9.999999999999986,
+      "date": "2026-11-30",
+      "close": 0.92,
+      "prev_close": 0.836,
+      "change_pct": 10.047846889952172,
       "high": 3.499,
       "low": 0.669,
-      "amount": 676663283.764,
+      "amount": 1265013242.151,
       "strategy_base_high": null,
       "strategy_base_source": "待人工确认",
       "price_basis": "未复权",
@@ -124,8 +124,8 @@
       "strategy_base_high": null,
       "strategy_base_source": "待人工确认",
       "price_basis": "未复权",
-      "status": "ok",
-      "error": null
+      "status": "stale",
+      "error": "Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。"
     },
     {
       "code": "513180",
@@ -141,8 +141,8 @@
       "strategy_base_high": null,
       "strategy_base_source": "待人工确认",
       "price_basis": "未复权",
-      "status": "ok",
-      "error": null
+      "status": "stale",
+      "error": "Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。"
     },
     {
       "code": "510880",
@@ -158,8 +158,8 @@
       "strategy_base_high": null,
       "strategy_base_source": "待人工确认",
       "price_basis": "未复权",
-      "status": "ok",
-      "error": null
+      "status": "stale",
+      "error": "Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。"
     },
     {
       "code": "159937",
@@ -175,8 +175,8 @@
       "strategy_base_high": null,
       "strategy_base_source": "待人工确认",
       "price_basis": "未复权",
-      "status": "ok",
-      "error": null
+      "status": "stale",
+      "error": "Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。"
     }
   ]
 }
