@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T18:11:25.013493+00:00",
-  "generated_at_beijing": "2026-12-30T02:11:25.013479+08:00",
+  "generated_at": "2026-12-30T22:32:41.353951+00:00",
+  "generated_at_beijing": "2026-12-31T06:32:41.353938+08:00",
   "source": "AKShare fund_etf_hist_em / Eastmoney",
   "frequency": "daily_after_close",
   "price_basis": "未复权",
-  "success_count": 4,
+  "success_count": 3,
   "total_count": 10,
   "items": [
     {
       "code": "510300",
       "name": "沪深300ETF",
       "sector": "宽基",
-      "date": "2026-12-29",
-      "close": 3.988,
-      "prev_close": 3.971,
-      "change_pct": 0.4281037522034792,
+      "date": "2026-12-30",
+      "close": 4.032,
+      "prev_close": 3.988,
+      "change_pct": 1.1033099297893756,
       "high": 5.933,
       "low": 2.04,
-      "amount": 4107223434.0,
+      "amount": 4767889949.0,
       "strategy_base_high": null,
       "strategy_base_source": "待人工确认",
       "price_basis": "未复权",
@@ -29,13 +29,13 @@
       "code": "512010",
       "name": "医药ETF",
       "sector": "医药",
-      "date": "2026-12-29",
-      "close": 0.38,
+      "date": "2026-12-30",
+      "close": 0.385,
       "prev_close": 0.38,
-      "change_pct": 0.0,
+      "change_pct": 1.3157894736842035,
       "high": 3.628,
       "low": 0.306,
-      "amount": 234699092.0,
+      "amount": 322732172.0,
       "strategy_base_high": null,
       "strategy_base_source": "待人工确认",
       "price_basis": "未复权",
@@ -56,8 +56,8 @@
       "strategy_base_high": null,
       "strategy_base_source": "待人工确认",
       "price_basis": "未复权",
-      "status": "ok",
-      "error": null
+      "status": "stale",
+      "error": "Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。"
     },
     {
       "code": "588000",
@@ -73,8 +73,8 @@
       "strategy_base_high": null,
       "strategy_base_source": "待人工确认",
       "price_basis": "未复权",
-      "status": "ok",
-      "error": null
+      "status": "stale",
+      "error": "Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。"
     },
     {
       "code": "516160",
@@ -165,18 +165,18 @@
       "code": "159937",
       "name": "油气ETF",
       "sector": "商品/油气",
-      "date": "2026-11-27",
-      "close": 7.425,
-      "prev_close": 7.251,
-      "change_pct": 2.3996690111708574,
+      "date": "2026-12-30",
+      "close": 7.26,
+      "prev_close": 7.37,
+      "change_pct": -1.4925373134328401,
       "high": 11.967,
       "low": 2.131,
-      "amount": 1249778419.0,
+      "amount": 455959899.7,
       "strategy_base_high": null,
       "strategy_base_source": "待人工确认",
       "price_basis": "未复权",
-      "status": "stale",
-      "error": "Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。"
+      "status": "ok",
+      "error": null
     }
   ]
 }
